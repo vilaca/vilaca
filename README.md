@@ -10,4 +10,4 @@ These are my most popular repositories ranked by the amount of stars awarded:<br
 |6|[**snake-in-space**](https://github.com/vilaca/snake-in-space)<br>Eat donuts to get bigger, blast the spiky foes (Pygame)|4|0|
 |7|[**cursor-chat-cleaner**](https://github.com/vilaca/cursor-chat-cleaner)<br>CLI to list, view, back up, and delete Cursor chats on macOS|4|0|
 
-<sub>This list is compiled automatically using Go, Github Actions and the Github API and was last updated on 11/December/2026.</sub>
+<sub>This list is compiled automatically using Go, Github Actions and the Github API and was last updated on 12/December/2026.</sub>
